@@ -1,0 +1,9 @@
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+pillow #работа с картинками в постгресе
+python-decouple #сокрытие данных
+drf-yasg #swagger
+django-filter
+redis #брокер задач
+celery #таск менеджер
